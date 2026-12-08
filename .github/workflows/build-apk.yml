@@ -16,6 +16,7 @@ jobs:
           if [ -f "GitHubApkBuilderAI.zip" ]; then
             unzip -o GitHubApkBuilderAI.zip
           fi
+          sed -i 's/libs.androidx.ui.tooling-preview/libs.androidx.ui.tooling.preview/g' app/build.gradle.kts
 
       - name: Set up JDK 21 (Temurin)
         uses: actions/setup-java@v4
